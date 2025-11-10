@@ -1,0 +1,35 @@
+<div class="filters">
+  <button [class.active]="filter === 'all'" (click)="setFilter('all')">Все</button>
+  <button [class.active]="filter === 'read'" (click)="setFilter('read')">Прочитанные</button>
+  <button [class.active]="filter === 'unread'" (click)="setFilter('unread')">Непрочитанные</button>
+</div>
+
+@if (stats$ | async; as stats) {
+  <div class="stats">
+    <span>Всего: {{ stats.total }}</span>
+    <span>Прочитано: {{ stats.read }}</span>
+    <span>Не прочитано: {{stats.unread}}</span>
+  </div>
+}
+
+<ul class="book-list">
+  @for (book of (books$ | async); track book.id) {
+    <li class="item">
+      <div class="left">
+        <input
+          type="checkbox"
+          [checked]="book.isRead"
+          (change)="toggle(book.id)"
+          aria-label="Отметить прочитано"
+        />
+        <div class="meta">
+          <div class="title" [class.read]="book.isRead">{{ book.title }}</div>
+          <div class="author">{{ book.author }}</div>
+        </div>
+      </div>
+        <button class="delete" (click)="remove(book.id)" aria-label="Удалить">
+          Удалить
+        </button>
+    </li>
+  }
+</ul>

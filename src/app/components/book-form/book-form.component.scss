@@ -1,0 +1,66 @@
+
+.book-form {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  font-family: "Jost", sans-serif;
+
+  .row {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 240px;
+    min-width: 0;
+  }
+
+  input {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #d8d8d8;
+    border-radius: 6px;
+    outline: none;
+    box-sizing: border-box;
+    font-family: "Jost", sans-serif;
+
+    &:focus {
+      border-color: #1976d2;
+    }
+
+    &.ng-invalid.ng-touched {
+      border-color: #f44336;
+    }
+  }
+
+  button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    background: #1976d2;
+    color: #fff;
+    cursor: pointer;
+    font-family: "Jost", sans-serif;
+
+    &:hover:not(:disabled) {
+      background: #145aa3;
+    }
+
+    &:disabled {
+      background: #ccc;
+      color: #666;
+      cursor: not-allowed;
+    }
+  }
+
+  .error-container {
+    display: flex;
+    min-height: 20px;
+    align-items: flex-start;
+    margin-top: 4px;
+  }
+
+  .error-message {
+    color: #f44336;
+    font-size: 11px;
+  }
+}
+

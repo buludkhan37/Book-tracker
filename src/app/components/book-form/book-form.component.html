@@ -1,0 +1,31 @@
+<form [formGroup]="form" (ngSubmit)="add()" class="book-form">
+  <div class="row">
+    <input type="text"
+      placeholder="Название книги"
+      formControlName="title"
+    />
+    <div class="error-container">
+      @if (form.get('title')?.touched && form.get('title')?.invalid) {
+        <div class="error-message">
+          Введите название книги
+        </div>
+      }
+    </div>
+  </div>
+
+  <div class="row">
+    <input type="text"
+      placeholder="Автор"
+      formControlName="author"
+    />
+    <div class="error-container">
+      @if (form.get('author')?.touched && form.get('author')?.invalid) {
+        <div class="error-message">
+          Введите автора книги
+        </div>
+      }
+    </div>
+  </div>
+
+  <button type="submit" [disabled]="form.invalid">Добавить</button>
+</form>

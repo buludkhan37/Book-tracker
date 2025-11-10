@@ -1,27 +1,47 @@
-# BookTracker
+# 📚 BookTracker — Управление списком книг
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.20.
+![Angular](https://img.shields.io/badge/Angular-18-red?logo=angular&logoColor=white)
+![NgRx](https://img.shields.io/badge/NgRx-Store%20%7C%20Effects-9B4DCA?logo=ngrx&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?logo=typescript&logoColor=white)
+![Status](https://img.shields.io/badge/status-active-success)
 
-## Development server
+---
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+> 🧠 Простое Angular-приложение для управления списком книг.  
+> Поддерживает добавление, удаление, отметку прочитанных книг и фильтрацию по статусу.  
+> Все данные сохраняются в **LocalStorage** с помощью **NgRx Store**.
 
-## Code scaffolding
+---
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## Основной функционал
 
-## Build
+- ➕ Добавление новых книг
+- ✅ Отметка книги как прочитанной / непрочитанной
+- ❌ Удаление книги
+- 🔍 Фильтрация по статусу:
+  - Все
+  - Прочитанные
+  - Непрочитанные
+- 📊 Отображение статистики
+- 💾 Сохранение данных в `localStorage` (через `ngrx-store-localstorage`)
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+---
 
-## Running unit tests
+## Установка зависимостей:
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+```bash
+  npm install
+```
+---
 
-## Running end-to-end tests
+## Запуск проекта:
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+```bash
+  ng serve
+```
 
-## Further help
+#### ||
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+```bash
+  npm run start
+```
